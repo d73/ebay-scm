@@ -1,0 +1,25 @@
+# data file created by:
+# http://crp-scmtools-03.corp.ebay.com/find/email_schedule.php
+# format:
+# $id|$branch|$voblist|$paths|$format|$emailto|$freq|$enddate|$users|$lastsent
+#
+#
+#
+# DELETED # 1352361663|f29805_gsp_alpha|ALL||html|DL-eBay-Farah-Directs|1|3-May-13||1352448063
+# DELETED # 1352361665|main|v3projectjars||html|dlau|3|04-Feb-13||1352409576
+# EXPIRED # 1352361666||v3core,v3dal,v3trading|/vobs/v3core/IncentiveDomain,/vobs/v3core/IncentivePrivateDomain,/vobs/v3core/IncentiveService,/vobs/v3core/IncentiveServiceImpl,/vobs/v3dal/DALSellerMktgEngine,/vobs/v3trading/ProductConfiguratorDomain,/vobs/v3trading/PromotionService,/vobs/v3trading/PromotionServiceImpl,/vobs/v3trading/SellerDiscountOfferCommonDomain,/vobs/v3trading/SellerDiscountOfferDomain,/vobs/v3trading/SellerDiscountOfferManagementServiceV2,/vobs/v3trading/SellerDiscountOfferManagementServiceV2Impl,/vobs/v3trading/SellerDiscountOfferManagementService,/vobs/v3trading/SellerDiscountOfferManagementServiceImpl,/vobs/v3trading/BundleManagementService,/vobs/v3trading/BundleManagementServiceImpl,/vobs/v3trading/ProductConfiguratorApplication,/vobs/v3trading/ProductConfiguratorApplicationContent,/vobs/v3trading/SellerDiscountOfferMgmtV4Application,/vobs/v3trading/SellerDiscountOfferMgmtV4ApplicationContent,/vobs/v3trading/BESProductBundle,/vobs/v3trading/ItemConfiguratorBizmo,/vobs/v3trading/ItemConfiguratorBizmoContent,/vobs/v3trading/UserIncentivesService,/vobs/v3trading/UserIncentivesServiceImpl,/vobs/v3trading/UserIncentivePrivateDomain,/vobs/v3trading/UserIncentivesServiceV1,/vobs/v3trading/UserIncentivesServiceV1Impl,/vobs/v3trading/UserIncentivesServiceV3,/vobs/v3trading/UserIncentivesServiceV3Impl|html|DL-ebay-PD-loyalty|1|04-Feb-13||1359792064
+# EXPIRED # 1353066104.32899||entities|/vobs/entities/generatable/xml/EbayEmails.xml|html|mramabadran|1|13-Feb-13||1354348866
+# DELETED # 1359422464.67031|||pom.xml,project.xml,projectCatalog.properties|html|dlau|1|28-Apr-2013||1359964888
+# EXPIRED # 1363822906.27167|e817_caboose|v4contentsource||csv|ychoi|1|25-Mar-2013|ychoi|0
+# DELETED # 1366044494.39692||v3buildconfig|/v3buildconfig/deliverables/mdssoa1/ApplicationConfigurationFiles/resources/com/ebay/corticon/init/production/MaestroDecisionTypeInit.xml,/v3buildconfig/deliverables/mdssoa2/ApplicationConfigurationFiles/resources/com/ebay/corticon/init/production/MaestroDecisionTypeInit.xml,/v3buildconfig/deliverables/mdssoa3/ApplicationConfigurationFiles/resources/com/ebay/corticon/init/production/MaestroDecisionTypeInit.xml,/v3buildconfig/deliverables/spssoa03/ApplicationConfigurationFiles/resources/com/ebay/corticon/init/production/MaestroDecisionTypeInit.xml|html|DL-eBay-Maestro-RulesUpdate-Alert|1|14-Jul-2020||1381388462
+# DELETED # 1368594273.9351||v3core,v3trading|/v3core/ContactApplicationV4,/v3core/ContactApplicationV4Content,/v3core/ContactDomain,/v3trading/MyMessagesApplicationV4,/v3trading/MyMessagesApplicationV4Content|html|DL-eBay-PD-MessagingCenter|1|31-Dec-2013|sjanarthanan,hakumar,asbalasubramania,vinasharma|1380870075
+# DELETED # 1368643905.28552||v4contentsource|/v4contentsource/source/en,/v4contentsource/source/en-SIMSHIP,|html|ychoi|2|16-Aug-2013|ychoi|0
+# EXPIRED # 1368643928.79427||v4contentsource|/v4contentsource/source/en,/v4contentsource/source/en-SIMSHIP,|html|ychoi|1|16-Aug-2013|ychoi|0
+# EXPIRED # 1368644093.08085|e825_caboose|v4contentsource||html|ychoi|1|16-May-2013||0
+# EXPIRED # 1368644280.00294||v4contentsource|/v4contentsource/source/en,/v4contentsource/source/en-SIMSHIP|html|ychoi|1|16-May-2013|ychoi|0
+# EXPIRED # 1390267878.37485||xmlschemas|/xmlschemas/CS/|html|yonxu|1|01-Feb-2014||1391155263
+# EXPIRED # 1392192300.46497|f4348_sttiecp_ph2|xmlschemas||html|jzhang8|1|13-May-2014||0
+# EXPIRED # 1402913435.25359|main|ALL||html|kmdellann|7|30-Dec-2014|kmdellann,falbertin,kuchandan,vinamishra,ainamdar|1419840076
+# EXPIRED # 1402990581.27414|main|ALL||csv|kmdellann|7|31-Dec-2014|kmdellann,falbertin,kuchandan,vinamishra,ainamdar|1419840077
+# DELETED # 1402990879.79944||de,es,fr,html,it,locale_benl,locale_pl,nl,uk|/html/html00/,/de/html00/de/,/uk/html00/UK/,/fr/html00/fr/,/it/html00/it/,/es/html00/es/,/nl/html00/nl/,/locale_benl/html00/benl/,/locale_pl/html00/pl/|html|kmdellann|7|31-Dec-2014|kmdellann,falbertin,kuchandan,vinamishra,ainamdar|1403679677
+# EXPIRED # 1425060967.52504|||/html|html|phoffman|1|3-Mar-2015||1425283265

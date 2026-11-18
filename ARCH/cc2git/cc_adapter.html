@@ -1,0 +1,55 @@
+<html>
+<head>
+<title>CC Adapter</title>
+</head>
+<body>
+<form method=get action=cc_adapter.pl>
+	<input type=submit name=op value="Display Adapter Setup"> &nbsp;&nbsp;&nbsp;&nbsp;
+	<input type=submit name=op value="List Baselines"> &nbsp;&nbsp;&nbsp;&nbsp;
+	<input type=submit name=op value="List Syncsets">
+</form>
+
+<br><hr><br>
+
+A baseline is a label applied on a VOB. One CC label can span multiple baselines (eg one baseline per VOB), and each VOB can have multiple baselines associated with it.<br>
+Current naming convention is &lt;LABEL&gt;_&lt;VOB&gt;<br>
+Example: E765_DEV_BASE on \v3core will be one baseline (E765_DEV_BASE_v3core). E765_DEV_BASE on \v3dal will be another baseline E765_DEV_BASE_v3dal.<br>
+
+<form method=get action=cc_adapter.pl>
+	Vobtag <input type=text name=vobtag>
+	CC Label <input type=text name=label>
+	<input type=submit name=op value="Import CC Label as Baseline">
+</form>
+
+<br><hr><br>
+
+A syncset is allows you to sync a given branch to a baseline. Notes:<br>
+- If you want to sync a branch across all vobs for a given label, you will need to create multiple sync sets.<br>
+- Sync sets are synced via "perl sync.pl". At the moment, this isn't automated yet. But it will be. Eventually.<br>
+- Only "ACTIVE" sync sets are synced.
+
+<form method=get action=cc_adapter.pl>
+	Baseline <input type=text name=baseline size=60><br>
+	CC Branch <input type=text name=ccbranch>
+	<input type=submit name=op value="Create Syncset">
+</form>
+
+<br><hr><br>
+
+<form method=get action=cc_adapter.pl>
+	Syncset # <input type=text name=syncset><br>
+	<input type=submit name=op value="Activate Syncset">
+	<input type=submit name=op value="Deactivate Syncset">
+</form>
+
+<br><hr><br>
+Derek's TODO list for this<br>
+- dig through perl code to get the real commands used for querying data instead of just sending in input via a text file<br>
+- dropdown lists for vobtag, baselines, syncsets<br>
+- disallow creation of existing sync sets or baselines<br>
+- ...?<br>
+<p>
+Wiki Page for CC/Git Bridge:<br>
+<a href="http://wiki2.arch.ebay.com/pages/viewpage.action?pageId=167238617">http://wiki2.arch.ebay.com/pages/viewpage.action?pageId=167238617</a><br>
+</body>
+</html>

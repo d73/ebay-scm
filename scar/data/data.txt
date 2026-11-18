@@ -1,0 +1,39 @@
+{
+	"systems" : {
+		"clearcase"	: "ClearCase",
+		"github"	: "GitHub",
+		"mgithub"	: "GitHub (Magento)",
+		"ppusers"	: "PayPal"
+	},
+
+	"active" : {
+		"clearcase"	: 1,
+		"github"	: 1,
+		"mgithub"	: 0,
+		"ppusers"	: 0
+	},
+
+	"groups" : {
+		"clearcase"	: "ccusers",
+		"github"	: "ghusers",
+		"mgithub"	: "enterprise-ghusers"
+	},
+
+	"admins" : {
+		"clearcase"	: "ccusers_admin",
+		"github"	: "ghusers-admin",
+		"mgithub"	: "enterprise-ghadmin"
+	},
+
+	"approval_emails" : {
+		"clearcase"	: "You MUST complete these final steps<ol><li>go to Start -> Control Panel -> System</li><li>on the left side, click on Advanced System Settings </li><li>click on Environment Variables </li><li>under the 'User Environment Variables' click on 'New' </li><li>Variable name = CLEARCASE_PRIMARY_GROUP </li><li>Variable value = CORP\\ccusers </li><li>press OK...OK...OK to close all the windows</li><li>wait for 30 minutes for the LDAP controller to sync up</li><li>log off your computer, log in again</li></ol>",
+		"github"	: "You MUST complete these final steps:<ol><li>Set up PingID as your 2FA at <a href=https://tokenaccess.corp.ebay.com/>https://tokenaccess.corp.ebay.com/</a></li><li>In some rare situations. you may need to wait up to 30 min for the LDAP controllers to sync up</li></ol>",
+		"mgithub"	: "placeholder message for magento github"
+	},
+
+	"notes" : {
+		"clearcase"	: "only used for legacy V3/V4 development",
+		"github"	: "github.corp.ebay.com",
+		"mgithub"	: "(obsolete) only for Magento/eBay Enterprise users"
+	}
+}

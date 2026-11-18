@@ -1,0 +1,85 @@
+#submit {
+	background-color: #0000ff;
+	color: white;
+	font-size: 20px;
+	text-decoration: none;
+	border-style: solid;
+	border-width: 3px;
+	border-color:gray;
+}
+
+h1 {
+	padding: 25px 50px;
+	background-color: #0000ff;
+	color: white;
+	font-size: 24px;
+	text-decoration: none;
+	border:none;
+	margin-top: 0px;
+}
+
+body {
+	background-image: url("images/seclock4.jpg");
+	background-size:cover;
+	background-attachment:fixed
+}
+
+table {
+	background-color: white;
+	color: black;
+	max-width: 700px;
+	width: 90%;
+}
+
+th {
+	text-decoration: none;
+	font-size: 18px;
+	text-align:left;
+}
+
+a {
+	color: red;
+}
+
+td.nowrap {
+	white-space: nowrap;
+}
+
+tr.nowrap {
+	white-space: nowrap;
+}
+
+
+tr:nth-child(2n+1) { background-color:white; }
+tr:nth-child(2n+2) { background-color:#f0f0f0; }
+tr#mono {background-color:white;}
+tr#grey {background-color:#f0f0f0;}
+
+img.logo {
+	position: fixed;
+	right: 0px;
+	top: 25px;
+}
+
+div.version {
+	text-align: right;
+	position: fixed;
+	right: 10px;
+	top: 10px;
+	font-size:18px;
+}
+
+button.submit {
+	background-color: #0000ff;
+	color: white;
+	font-size: 20px;
+	text-decoration: none;
+	border-style: solid;
+	border-width: 3px;
+	border-color:gray;
+}
+
+label {
+	display:block;
+}
+

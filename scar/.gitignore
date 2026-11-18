@@ -1,0 +1,8 @@
+logs
+cache
+email_archives
+data/stats.txt
+data/check_ghusers.txt
+data/*.token
+data/client_secret.txt
+test.*

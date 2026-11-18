@@ -1,0 +1,11 @@
+Welcome to the ARCH product.  This is a self-contained product to bridge the gap between ClearCase and Git.  Two main contributors are Derek Lau and Patrick Mrowczynski.  
+
+Latest update?
+
+15-Jun-2012 : We are finishing up the initial touches of the simple "checkout/in, add, and delete" operations between ClearCase and Git.  With some simple deliverables complete, we can publicize some of what we have.
+
+-- Patrick Mrowczynski
+
+Wiki page: https://github.scm.corp.ebay.com/SCM/ARCH/wiki (yes, it's the tab at the top, just click it)
+
+Wiki page: http://wiki2.arch.ebay.com/pages/viewpage.action?pageId=167238617
